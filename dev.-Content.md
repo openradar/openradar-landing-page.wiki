@@ -12,4 +12,4 @@ HowTo add:
 
 * [[Pages | dev. Pages]]
 * [[News | dev. News]]
-* [[Projects | dev. Projects
+* [[Projects | dev. Projects]]
