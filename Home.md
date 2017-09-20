@@ -1,4 +1,4 @@
-Welcome to the openradar-landing-page wiki!
+# Welcome to the openradar-landing-page wiki!
 
 Here you will find a short write-up about the workflow to create the static site at http://openradarscience.org.
 
