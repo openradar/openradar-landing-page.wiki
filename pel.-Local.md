@@ -20,5 +20,22 @@ Now you can start the development server by issuing:
 $ ./develop_server.sh
 ```
 
-Open the browser of your linking and direct it to [http://localhost:8000](http://localhost:8000) and you will see the rendered version of the source. You can now edit/add source files and automagically the source will be rendered. Just refresh your browser.
+Open a browser and direct it to [http://localhost:8000](http://localhost:8000) and you will see the rendered version of the source. You can now edit/add source files and automagically the source will be rendered. Just refresh your browser.
+
+## A note on MS Windows
+
+Preparation of the local environment works the same as on Linux. We recommend to create a `conda` environment (e.g. named `pelican`) where you can
+
+```bash
+(pelican) > pip install -r requirements.txt
+```
+
+the requirements. In order to render and serve the Pelican pages, replace the call to `$ ./develop_server.sh` by
+
+```bash
+(pelican) > start winrun.bat
+(pelican) > start winserve.bat
+```
+
+Then edit/add pages and view them on [http://localhost:8000](http://localhost:8000). This is a quick-and-dirty solution and might not be as robust as `$ ./develop_server.sh` on Linux. So far, however, it worked well on Windows 7.
 
